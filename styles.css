@@ -277,6 +277,8 @@ h1, h2, p { margin-top: 0; }
 .photo-tall { grid-row: span 2; }
 .photo-wide { grid-column: span 2; }
 .photo-wide img { object-position: center 52%; }
+.photo-wide-desktop { grid-column: span 2; }
+.photo-wide-desktop img { object-position: center 25%; }
 
 .final-note { position: relative; display: flex; min-height: 405px; flex-direction: column; align-items: center; justify-content: center; overflow: hidden; padding: 65px 25px; background: var(--olive-deep); color: var(--white); text-align: center; }
 .final-note::before, .final-note::after { position: absolute; width: 265px; height: 265px; border: 1px solid rgb(255 255 255 / 10%); border-radius: 50%; content: ''; }
@@ -436,6 +438,8 @@ h1, h2, p { margin-top: 0; }
   .gallery-heading h2 { font-size: 48px; }
   .gallery-heading > p { margin-top: 8px; font-size: 12px; }
   .photo-grid { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 176px; gap: 9px; }
+  .photo-wide-desktop { grid-column: auto; }
+  .photo-wide-desktop img { object-position: center 34%; }
   .gallery-photo span { right: 9px; bottom: 8px; left: 9px; font-size: 16px; }
   .final-note { width: 100%; min-height: 375px; }
   .final-note h2 { font-size: 57px; }
