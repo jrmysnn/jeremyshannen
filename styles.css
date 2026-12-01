@@ -160,9 +160,6 @@ h1, h2, p { margin-top: 0; }
 .party-role { color: #858876; font-size: 10px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; }
 .party-name { color: #535649; font-family: var(--serif); font-size: 17px; line-height: 1.2; }
 
-.gift-note { max-width: 435px; margin: 24px 0 0 46px; padding: 15px 18px; border-left: 2px solid var(--olive-mid); background: #f0f0e5; }
-.gift-note h3 { margin: 0 0 5px; color: var(--olive); font-family: var(--serif); font-size: 20px; font-weight: 600; }
-.gift-note p { margin: 0; color: #5f6255; font-size: 13px; line-height: 1.7; }
 
 .palette-section { padding-bottom: 112px; }
 .palette-heading { margin-bottom: 23px; text-align: center; }
@@ -192,6 +189,30 @@ h1, h2, p { margin-top: 0; }
 .venue-schedule time { min-width: 76px; color: var(--olive); font-family: var(--serif); font-size: 21px; font-weight: 600; }
 .venue-schedule span { color: #5f6255; font-size: 12px; }
 .venue-map-link { margin-left: 0; }
+.venue-directions { display: flex; align-items: center; gap: 22px; margin-top: 26px; }
+.venue-qr { flex: none; margin: 0; text-align: center; }
+.venue-qr img { display: block; width: 120px; height: 120px; padding: 6px; border: 1px solid rgb(184 158 104 / 55%); background: #fff; }
+.venue-qr figcaption { margin-top: 7px; color: var(--muted); font-size: 10px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; }
+.venue-links { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; }
+.venue-links .text-link { margin-top: 4px; }
+.venue-parking { margin: 10px 0 0; color: #5f6255; font-size: 12px; }
+.venue-parking strong { color: var(--olive); }
+.dress-code { max-width: 520px; margin: 16px auto 0; color: #5f6255; font-size: 14px; line-height: 1.7; }
+.dress-code strong { color: var(--olive-deep); font-weight: 600; }
+.wedding-party-card .sponsor-group .people-list { display: grid; gap: 0; }
+.notes-section { padding-bottom: 112px; }
+.notes-heading { margin-bottom: 30px; text-align: center; }
+.notes-heading .eyebrow { margin-bottom: 10px; }
+.notes-heading h2 { margin: 0; color: var(--olive-deep); font-family: var(--serif); font-size: clamp(42px, 5vw, 58px); font-weight: 500; letter-spacing: -.035em; line-height: 1; }
+.notes-heading h2 em { color: var(--olive-mid); font-weight: 400; }
+.notes-grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 14px; }
+.note-card { grid-column: span 2; position: relative; padding: 22px 22px 24px; border-top: 1px solid #d5d9c8; background: rgb(243 242 233 / 55%); text-align: center; }
+.note-card:nth-child(4) { grid-column: 2 / span 2; }
+.note-card::before { position: absolute; top: -1px; left: 50%; width: 34px; height: 2px; background: var(--gold); content: ''; transform: translateX(-50%); }
+.note-icon { display: block; margin-bottom: 6px; color: var(--gold); font-size: 16px; }
+.note-card h3 { margin: 0 0 8px; color: var(--olive); font-family: var(--serif); font-size: 22px; font-weight: 600; }
+.note-card p { margin: 0; color: #5f6255; font-size: 13px; line-height: 1.7; }
+.note-card strong { color: var(--olive-deep); font-weight: 600; }
 
 .faith-section { padding-bottom: 120px; }
 .faith-card { display: grid; max-width: 900px; grid-template-columns: 90px 1fr; align-items: center; gap: clamp(30px, 6vw, 72px); margin-inline: auto; padding: 36px clamp(22px, 6vw, 64px); border-block: 1px solid #d5d9c8; background: rgb(243 242 233 / 55%); }
@@ -375,13 +396,16 @@ h1, h2, p { margin-top: 0; }
   .people-heading .eyebrow { font-size: 10px; letter-spacing: .15em; }
   .people-heading h2 { font-size: 54px; }
   .people-grid { grid-template-columns: 1fr; gap: 10px; }
+  .notes-section { padding-bottom: 85px; }
+  .notes-heading h2 { font-size: 48px; }
+  .notes-grid { grid-template-columns: 1fr; gap: 10px; }
+  .note-card, .note-card:nth-child(4) { grid-column: auto; padding: 20px 18px; }
   .people-card { padding: 21px 20px; }
   .people-card h3 { font-size: 22px; }
   .people-card-wide .people-list-columns { columns: 2; column-gap: 18px; }
   .party-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .sponsor-columns { gap: 12px; }
   .sponsor-group + .sponsor-group { padding-left: 8px; }
-  .gift-note { margin-left: 0; padding: 14px 16px; }
   .palette-section { padding-bottom: 85px; }
   .palette-heading h2 { font-size: 48px; }
   .palette-swatches { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 13px; }

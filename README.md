@@ -1,26 +1,26 @@
 # Jeremy & Shannen Wedding Invitation
 
-A responsive, static wedding invitation website made for GitHub Pages. The logo, portraits, new couple photo, and transparent walker sprite sheets in `assets/` are local files. The walker sprite sheets are derived from the supplied GIFs. Display fonts load from Google Fonts, with system fallbacks if they are unavailable.
+A responsive, static wedding invitation website hosted on GitHub Pages at https://jeremyandshannen.online. No build step is required: edit the files and push.
 
-## Publish with GitHub Pages
+## Event details on the page
 
-1. Add the contents of this folder to the root of a GitHub repository.
-2. In the repository, open **Settings → Pages**.
-3. Under **Build and deployment**, choose **Deploy from a branch**, select the `main` branch and `/ (root)`, then save.
-4. GitHub Pages will provide the published site URL in the same settings panel.
+- **Date:** Sunday, December 20, 2026
+- **Schedule:** 3:00 PM garden ceremony · 5:30 PM grazing · 6:00 PM reception
+- **Venue:** Angel Gabriel's Garden, Sta. Maria, Bulacan ([Maps](https://maps.app.goo.gl/J6DLzpmKj7XB2bGL6) · [Facebook](https://www.facebook.com/AngelGabrielGarden))
+- **Dress code:** semi-formal or formal, in the wedding palette
 
-No build step is required. The countdown is set to December 20, 2026 at 2:30 PM Philippines Time. The walkers approach across the final 120 days. The downloadable calendar invite is `calendar.ics`.
+If any of these change, update every place they appear:
 
-The invitation opens with an animated envelope. The venue schedule, wedding party, color palette, and `#ForeverJereMyShannen` branding are included on the page.
+- `index.html`: hero, "Our day", venue schedule, final note
+- `script.js`: the `ceremony` date drives the countdown and the walking couple
+- `calendar.ics`: `DTSTART`/`DTEND` are in UTC (PHT minus 8 hours); bump `SEQUENCE` when you change it
 
-## RSVP
+## Files
 
-No RSVP contact or response service was provided, so the site does not pretend to submit guest responses. Add an RSVP email address or form service before sharing the invitation if you want guests to reply through the site.
+- `assets/`: photos, monogram, walker sprite sheets, and `venue-map-qr.png` (QR code for the Google Maps link)
+- `qr-gcash.jpg`, `qr-metro.jpg`: QR codes for monetary gifts
+- `calendar.ics`: the "Save the date" calendar invite
 
-## Monetary gifts
+The page has `noindex` so search engines don't list it (it includes the guest list). Remove that meta tag if you want it searchable.
 
-The GCash and InstaPay cards use decorative, non-scannable placeholders in `assets/gcash-qr-placeholder.svg` and `assets/instapay-qr-placeholder.svg`. Replace each placeholder with the couple’s real QR image before sharing the site; the current samples cannot receive payments.
-
-## Photos
-
-The portraits were selected from the supplied `weddinginvitationwebsite` folder, rotated using their camera metadata, resized, and compressed for the web.
+After changing CSS or JS, bump the `?v=` value on the `styles.css` and `script.js` links in `index.html` so guests' browsers load the new version.

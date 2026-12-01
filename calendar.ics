@@ -5,11 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:jeremy-shannen-20261220@wedding-invitation
-DTSTAMP:20260928T000000Z
-DTSTART:20261220T063000Z
-DTEND:20261220T093000Z
+DTSTAMP:20261201T000000Z
+SEQUENCE:1
+DTSTART:20261220T070000Z
+DTEND:20261220T140000Z
 SUMMARY:Jeremy and Shannen's Wedding
 LOCATION:Angel Gabriel's Garden\, Sta. Maria\, Bulacan
-DESCRIPTION:Join Jeremy Sison and Shannen Mikee Reyes as they celebrate their wedding. Ceremony begins at 2:30 PM Philippines Time.
+URL:https://maps.app.goo.gl/J6DLzpmKj7XB2bGL6
+DESCRIPTION:Join Jeremy Sison and Shannen Mikee Reyes as they celebrate th
+ eir wedding.\n\n3:00 PM Garden ceremony\n5:30 PM Grazing\n6:00 PM Recepti
+ on\n\nDress code: semi-formal or formal in our wedding palette (army gree
+ n\, deep olive\, sage\, champagne).\n\nDirections: https://maps.app.goo.gl
+ /J6DLzpmKj7XB2bGL6\nDetails: https://jeremyandshannen.online
 END:VEVENT
 END:VCALENDAR

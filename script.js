@@ -1,5 +1,5 @@
 (() => {
-  const ceremony = new Date('2026-12-20T14:30:00+08:00');
+  const ceremony = new Date('2026-12-20T15:00:00+08:00');
   const countdownFields = Object.fromEntries(
     [...document.querySelectorAll('[data-count]')].map((field) => [field.dataset.count, field]),
   );
